@@ -1,0 +1,79 @@
+:root {
+    --bg: #071021; /* dark navy */
+    --surface: #0b1a27; /* card surface */
+    --primary: #0ea5e9; /* blue/cyan */
+    --primary-600: #0369a1;
+    --text: #e6f2ff;
+    --muted: #94a3b8;
+
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+
+    color-scheme: dark;
+    color: var(--text);
+    background-color: var(--bg);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+    font-weight: 600;
+    color: var(--primary);
+    text-decoration: inherit;
+}
+a:hover {
+    color: var(--primary-600);
+}
+
+body {
+    margin: 0;
+    display: flex;
+    place-items: center;
+    min-width: 320px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #071021 0%, #02060a 100%);
+    color: var(--text);
+}
+
+h1 {
+    font-size: 3.2em;
+    line-height: 1.1;
+}
+
+button {
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    padding: 0.6em 1.2em;
+    font-size: 1em;
+    font-weight: 600;
+    font-family: inherit;
+    background-color: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 24px rgba(2, 6, 23, 0.6);
+}
+button:focus,
+button:focus-visible {
+    outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --bg: #ffffff;
+        --surface: #f8fafc;
+        --primary: #0369a1;
+        --text: #0f1724;
+        --muted: #475569;
+    }
+    a:hover {
+        color: var(--primary-600);
+    }
+}
